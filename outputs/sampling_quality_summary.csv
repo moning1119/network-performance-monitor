@@ -1,0 +1,4 @@
+﻿version,samples,duration_sec,expected_samples_approx,max_gap_sec,median_gap_sec,over_4_5_sec
+V1.0 下載區段,3,180.0,60.0,60.0,,
+V1.1 下載區段,83,248.716,82.90533333333333,3.0,,
+V1.1 完整量測,438,1311.0,438.0,3.0,3.0,0.0

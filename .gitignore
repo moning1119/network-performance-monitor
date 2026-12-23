@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Private monitoring data and database files
+data/
+*.sqlite*
+*.db
+*.log
+
+# Publish only known aggregate and synthetic experiment outputs
+outputs/*
+!outputs/.gitkeep
+!outputs/benchmark_metrics.csv
+!outputs/multi_seed_metrics.csv
+!outputs/scenario_recall.csv
+!outputs/synthetic_samples.csv
+!outputs/real_download_summary.csv
+!outputs/real_legacy_summary.csv
+!outputs/sampling_quality_summary.csv
+!outputs/validation_notes.md
